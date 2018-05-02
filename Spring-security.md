@@ -33,7 +33,7 @@ bean id=bcryptPasswordEncoder class=org.springframework.security.crypto.bcrypt.B
 ***
 
 @Autowired
-    BCryptPasswordEncoder passwordEncoder;
+   BCryptPasswordEncoder passwordEncoder;
 
 passwordEncoder.encode(password) // 암호화
 
