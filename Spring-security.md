@@ -22,7 +22,12 @@
 ***
 
 * spring-security.xml 생성
+
+***
+
 bean id=bcryptPasswordEncoder class=org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder
+
+***
 
 * JAVA
 ***
