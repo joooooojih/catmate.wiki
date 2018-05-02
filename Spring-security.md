@@ -22,15 +22,21 @@
 ***
 
 * spring-security.xml 생성
+
 ***
+
 <bean id="bcryptPasswordEncoder" class="org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder" />
+
 ***
+
 * JAVA
 ***
+
 @Autowired
     BCryptPasswordEncoder passwordEncoder;
 
 passwordEncoder.encode(password) // 암호화
 
 passwordEncoder.matches(비교할 비밀번호, 암호화된 비밀번호);
+
 ***
